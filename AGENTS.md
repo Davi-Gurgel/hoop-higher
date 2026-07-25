@@ -1,5 +1,18 @@
 # Repository Guidelines
 
+## STOP: this repository is frozen
+
+`hoop-higher` is **feature-frozen**. It is the frozen reference implementation for **Stat Line**, the Rust + TanStack reimplementation tracked in [#101](https://github.com/Davi-Gurgel/hoop-higher/issues/101), and the reference is pinned at tag **`reference-v1`** (commit `089bc37`, version `0.3.0`).
+
+**Do not open pull requests against this repository.** This holds even though issues here still carry `ready-for-agent` — that label predates the freeze and does not authorize work. The backlog is deliberately left intact for after Stat Line replaces this app; it is not a queue to pick from.
+
+Only two kinds of change are still accepted, and only when the user asks for them by name:
+
+- Documentation that describes the freeze or the reimplementation.
+- A deliberate re-pin of `reference-v1`, which requires updating this section, the tag, and `spec/rules.md` in the Stat Line repo together.
+
+Everything below describes how this app was built, and stays as reference for reimplementing it.
+
 ## Project Structure & Module Organization
 
 `hoop-higher` is a Python 3.13 Textual TUI app with package code in `src/hoophigher/`.
